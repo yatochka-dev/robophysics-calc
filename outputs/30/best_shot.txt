@@ -1,0 +1,5 @@
+selected_shot=30deg17
+selection_rule=largest_xmax
+xmax_m=2.914198
+v0_m_per_s=5.745512
+actual_angle_deg=36.425708

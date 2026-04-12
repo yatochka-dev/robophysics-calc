@@ -1,0 +1,5 @@
+xmax_mean_m=2.399193
+v0_mean_m_per_s=4.818164
+actual_angle_mean_deg=46.073992
+xmax_standard_deviation_m=0.524917
+v0_standard_deviation_m_per_s=0.576596

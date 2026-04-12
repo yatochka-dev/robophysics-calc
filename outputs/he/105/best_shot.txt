@@ -1,0 +1,5 @@
+selected_shot=105he23
+selection_rule=largest_xmax
+xmax_m=2.806699
+v0_m_per_s=4.476334
+actual_angle_deg=46.364507

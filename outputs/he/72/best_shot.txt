@@ -1,0 +1,5 @@
+selected_shot=72he29
+selection_rule=largest_xmax
+xmax_m=2.644979
+v0_m_per_s=4.516121
+actual_angle_deg=45.015458

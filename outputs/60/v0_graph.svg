@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <rect width="100%" height="100%" fill="white" />
+  <text x="450" y="30" font-size="24" text-anchor="middle">Angle 60 deg: v0</text>
+  <line x1="60" y1="60" x2="60" y2="440" stroke="#333" stroke-width="2" />
+  <line x1="60" y1="440" x2="840" y2="440" stroke="#333" stroke-width="2" />
+  <polyline fill="none" stroke="#dc2626" stroke-width="3" points="60.00,390.55 86.90,100.61 113.79,331.02 140.69,107.65 167.59,171.65 194.48,380.74 221.38,228.26 248.28,438.05 275.17,421.28 302.07,194.84 328.97,143.19 355.86,60.00 382.76,224.66 409.66,195.48 436.55,186.40 463.45,178.84 490.34,145.83 517.24,440.00 544.14,193.37 571.03,163.50 597.93,170.29 624.83,159.51 651.72,396.97 678.62,199.78 705.52,206.22 732.41,355.74 759.31,107.77 786.21,135.24 813.10,94.36 840.00,422.48" />
+  <circle cx="60.00" cy="390.55" r="4" fill="#dc2626" />
+  <circle cx="86.90" cy="100.61" r="4" fill="#dc2626" />
+  <circle cx="113.79" cy="331.02" r="4" fill="#dc2626" />
+  <circle cx="140.69" cy="107.65" r="4" fill="#dc2626" />
+  <circle cx="167.59" cy="171.65" r="4" fill="#dc2626" />
+  <circle cx="194.48" cy="380.74" r="4" fill="#dc2626" />
+  <circle cx="221.38" cy="228.26" r="4" fill="#dc2626" />
+  <circle cx="248.28" cy="438.05" r="4" fill="#dc2626" />
+  <circle cx="275.17" cy="421.28" r="4" fill="#dc2626" />
+  <circle cx="302.07" cy="194.84" r="4" fill="#dc2626" />
+  <circle cx="328.97" cy="143.19" r="4" fill="#dc2626" />
+  <circle cx="355.86" cy="60.00" r="4" fill="#dc2626" />
+  <circle cx="382.76" cy="224.66" r="4" fill="#dc2626" />
+  <circle cx="409.66" cy="195.48" r="4" fill="#dc2626" />
+  <circle cx="436.55" cy="186.40" r="4" fill="#dc2626" />
+  <circle cx="463.45" cy="178.84" r="4" fill="#dc2626" />
+  <circle cx="490.34" cy="145.83" r="4" fill="#dc2626" />
+  <circle cx="517.24" cy="440.00" r="4" fill="#dc2626" />
+  <circle cx="544.14" cy="193.37" r="4" fill="#dc2626" />
+  <circle cx="571.03" cy="163.50" r="4" fill="#dc2626" />
+  <circle cx="597.93" cy="170.29" r="4" fill="#dc2626" />
+  <circle cx="624.83" cy="159.51" r="4" fill="#dc2626" />
+  <circle cx="651.72" cy="396.97" r="4" fill="#dc2626" />
+  <circle cx="678.62" cy="199.78" r="4" fill="#dc2626" />
+  <circle cx="705.52" cy="206.22" r="4" fill="#dc2626" />
+  <circle cx="732.41" cy="355.74" r="4" fill="#dc2626" />
+  <circle cx="759.31" cy="107.77" r="4" fill="#dc2626" />
+  <circle cx="786.21" cy="135.24" r="4" fill="#dc2626" />
+  <circle cx="813.10" cy="94.36" r="4" fill="#dc2626" />
+  <circle cx="840.00" cy="422.48" r="4" fill="#dc2626" />
+  <text x="16" y="60" font-size="12">5.456026</text>
+  <text x="16" y="250" font-size="12">4.455268</text>
+  <text x="16" y="440" font-size="12">3.238286</text>
+  <text x="450" y="490" font-size="14" text-anchor="middle">measurement file</text>
+  <text x="20" y="250" font-size="14" text-anchor="middle" transform="rotate(-90 20,250)">v0 (m/s)</text>
+  <text x="60.00" y="462" font-size="10" text-anchor="end" transform="rotate(-35 60.00,462)">60deg1</text>
+  <text x="86.90" y="462" font-size="10" text-anchor="end" transform="rotate(-35 86.90,462)">60deg2</text>
+  <text x="113.79" y="462" font-size="10" text-anchor="end" transform="rotate(-35 113.79,462)">60deg3</text>
+  <text x="140.69" y="462" font-size="10" text-anchor="end" transform="rotate(-35 140.69,462)">60deg4</text>
+  <text x="167.59" y="462" font-size="10" text-anchor="end" transform="rotate(-35 167.59,462)">60deg5</text>
+  <text x="194.48" y="462" font-size="10" text-anchor="end" transform="rotate(-35 194.48,462)">60deg6</text>
+  <text x="221.38" y="462" font-size="10" text-anchor="end" transform="rotate(-35 221.38,462)">60deg7</text>
+  <text x="248.28" y="462" font-size="10" text-anchor="end" transform="rotate(-35 248.28,462)">60deg8</text>
+  <text x="275.17" y="462" font-size="10" text-anchor="end" transform="rotate(-35 275.17,462)">60deg9</text>
+  <text x="302.07" y="462" font-size="10" text-anchor="end" transform="rotate(-35 302.07,462)">60deg10</text>
+  <text x="328.97" y="462" font-size="10" text-anchor="end" transform="rotate(-35 328.97,462)">60deg11</text>
+  <text x="355.86" y="462" font-size="10" text-anchor="end" transform="rotate(-35 355.86,462)">60deg12</text>
+  <text x="382.76" y="462" font-size="10" text-anchor="end" transform="rotate(-35 382.76,462)">60deg13</text>
+  <text x="409.66" y="462" font-size="10" text-anchor="end" transform="rotate(-35 409.66,462)">60deg14</text>
+  <text x="436.55" y="462" font-size="10" text-anchor="end" transform="rotate(-35 436.55,462)">60deg15</text>
+  <text x="463.45" y="462" font-size="10" text-anchor="end" transform="rotate(-35 463.45,462)">60deg16</text>
+  <text x="490.34" y="462" font-size="10" text-anchor="end" transform="rotate(-35 490.34,462)">60deg17</text>
+  <text x="517.24" y="462" font-size="10" text-anchor="end" transform="rotate(-35 517.24,462)">60deg18</text>
+  <text x="544.14" y="462" font-size="10" text-anchor="end" transform="rotate(-35 544.14,462)">60deg19</text>
+  <text x="571.03" y="462" font-size="10" text-anchor="end" transform="rotate(-35 571.03,462)">60deg20</text>
+  <text x="597.93" y="462" font-size="10" text-anchor="end" transform="rotate(-35 597.93,462)">60deg21</text>
+  <text x="624.83" y="462" font-size="10" text-anchor="end" transform="rotate(-35 624.83,462)">60deg22</text>
+  <text x="651.72" y="462" font-size="10" text-anchor="end" transform="rotate(-35 651.72,462)">60deg23</text>
+  <text x="678.62" y="462" font-size="10" text-anchor="end" transform="rotate(-35 678.62,462)">60deg24</text>
+  <text x="705.52" y="462" font-size="10" text-anchor="end" transform="rotate(-35 705.52,462)">60deg25</text>
+  <text x="732.41" y="462" font-size="10" text-anchor="end" transform="rotate(-35 732.41,462)">60deg26</text>
+  <text x="759.31" y="462" font-size="10" text-anchor="end" transform="rotate(-35 759.31,462)">60deg27</text>
+  <text x="786.21" y="462" font-size="10" text-anchor="end" transform="rotate(-35 786.21,462)">60deg28</text>
+  <text x="813.10" y="462" font-size="10" text-anchor="end" transform="rotate(-35 813.10,462)">60deg29</text>
+  <text x="840.00" y="462" font-size="10" text-anchor="end" transform="rotate(-35 840.00,462)">60deg30</text>
+</svg>
